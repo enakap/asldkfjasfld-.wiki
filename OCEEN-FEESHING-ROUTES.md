@@ -1,7 +1,9 @@
-Resources: 
+**Resources:** 
 [Tyo'to's guide](https://guides.ffxivteamcraft.com/guide/ocean-fishing-points), 
 [Jithra's guide](https://docs.google.com/document/d/1mq6ev7QbUn1goZWOQk8ByxruQBeZdaVDmSYypI8aeCA/edit),
 [Tracker](https://ffxiv.oceanfishing.boats/index.html)
+
+**scuffed**
 
 # Jellyfish
 ## Galadion Bay - Zone 1
