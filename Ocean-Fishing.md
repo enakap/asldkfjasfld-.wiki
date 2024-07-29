@@ -3,15 +3,20 @@
 [Jithra's guide](https://docs.google.com/document/d/1mq6ev7QbUn1goZWOQk8ByxruQBeZdaVDmSYypI8aeCA/edit),
 [Tracker](https://ffxiv.oceanfishing.boats/index.html)
 
-These presets should automatically switch from Normal - Spectral - After. The only manual thing you have to do is switch to the next normal preset based on the zone and the baits for Normal and After preset. This also assumes you have 1k+ GP. 
+These presets should automatically switch from Normal - Spectral - After. The only manual thing you have to do is switch to the next normal preset based on the zone and the baits for Normal and After preset.
 
-Change the GP values of Chum and Patience in all of the normal presets based on your GP in the auto cast tab.
+**Normal** - Catches any fish no DH or TH
 
-Make sure the Patience value is 1 less than your max GP and Chum is 50 or 100 less than your max GP. Patience is used to build Angler's Art stacks and Chum is used to prevent it from being cast constantly while we are also catching more fish.
+**Spectral** - Will try to do the giga DH - IC - PC - TH/DH combo on the highest point fish. The baits will be automatically swapped from normal
+
+**After** - Will focus on your voyage mission and try to get intuition fish. You will have to change the bait depending on your mission
+
+This assumes you have 1k+ GP so you might have to change the GP values of Chum and Patience in all of the normal presets based on your GP in the **Auto Cast Tab**. We only want to used Patience once per normal zone so 
+make sure the Patience value is 1 less than your max GP and Chum is 50 or 100 less than your max GP. Patience is used to build Angler's Art stacks and Chum is used to prevent it from being cast constantly while we are also catching more fish.
 
 or you can just disable them idk 
 
-This is meant so you can be semi-afk and while having more optimized points
+This is meant so you can be semi-afk and while getting high points (I hope)
 
 
 # Jellyfish
