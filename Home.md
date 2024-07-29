@@ -1,1 +1,1 @@
-Welcome to the skibidi-ocean-fishing wiki!
+[Ocean Fishing Points](https://github.com/enakap/skibidi-ocean-fishing/wiki/OCEEN-FEESHING-ROUTES)
