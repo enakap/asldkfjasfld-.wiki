@@ -7,7 +7,7 @@
 
 # Jellyfish
 ## Galadion Bay - Zone 1
-### Zone 1 Normal - Galadion Bay - Krill for Spectral
+### Zone 1 Normal - Krill for Spectral
 <div style="overflow-x: auto; border: 1px solid #ddd; padding: 10px; max-width: 100%;">
   
     
