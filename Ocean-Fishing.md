@@ -7,9 +7,9 @@ These presets should automatically switch from Normal - Spectral - After. The on
 
 **Normal** - Catches any fish no DH or TH
 
-**Spectral** - Will try to do the giga DH - IC - PC - TH/DH combo on fish with the highest yield points. The preset and baits will automatically be applied if the spectral current was proc'd from the Normal preset
+**Spectral** - Will try to do the giga DH - IC - PC - TH/DH combo on fish with the highest yield points. This preset and bait will be automatically applied if the spectral current was proc'd from the Normal preset
 
-**After** - Will focus on your voyage mission and try to get intuition fish. You will have to change the bait depending on your mission
+**After** - Will focus on your voyage mission and try to get intuition fish. This preset will be automatically applied after the spectral current ends from the Spectral preset. You will have to change the bait depending on your mission
 
 This assumes you have 1k+ GP so you might have to change the GP values of Chum and Patience in all of the normal presets based on your GP in the **Auto Cast Tab**. We only want to used Patience once per normal zone so 
 make sure the Patience value is 1 less than your max GP and Chum is 50 or 100 less than your max GP. Patience is used to build Angler's Art stacks and Chum is used to prevent it from being cast constantly while we are also catching more fish.
