@@ -7,7 +7,7 @@ These presets should automatically switch from Normal - Spectral - After. The on
 
 **Normal** - Catches any fish no DH or TH
 
-**Spectral** - Will try to do the giga DH - IC - PC - TH/DH combo on fish with the highest yield points. This preset and bait will be automatically applied if the spectral current was proc'd from the Normal preset
+**Spectral** - Will mainly do the giga DH - IC - PC - TH/DH combo on fish with the highest yield points or DH/TH insta cast fish. This preset and bait will be automatically applied if the spectral current was proc'd from the Normal preset
 
 **After** - Will focus on your voyage mission and try to get intuition fish. This preset will be automatically applied after the spectral current ends from the Spectral preset. You will have to change the bait depending on your mission
 
