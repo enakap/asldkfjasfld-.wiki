@@ -3,7 +3,7 @@
 [Jithra's guide](https://docs.google.com/document/d/1mq6ev7QbUn1goZWOQk8ByxruQBeZdaVDmSYypI8aeCA/edit),
 [Tracker](https://ffxiv.oceanfishing.boats/index.html)
 
-TO MY FUTURE SELF IN CASE I FORGET
+A GUIDE FOR MY FUTURE SELF INCASE I FORGOR
 
 These presets should automatically switch from Normal - Spectral - After. The only manual thing you have to do is switch to the next normal preset based on the zone and the baits for Normal and After preset.
 
